@@ -418,9 +418,9 @@
 	branch = master
 	ignore = dirty
 	shallow = true
-[submodule "Quake1"]
+[submodule "Quake"]
 	path = Quake
-	url = https://github.com/libretro-thumbnails/Quake1.git
+	url = https://github.com/libretro-thumbnails/Quake.git
 	branch = master
 	ignore = dirty
 	shallow = true
@@ -682,9 +682,9 @@
 	branch = main
 	ignore = dirty
 	shallow = true
-[submodule "Atari - 8-bit"]
+[submodule "Atari - 8-bit Family"]
 	path = Atari - 8-bit Family
-	url = https://github.com/libretro-thumbnails/Atari_-_8-bit.git
+	url = https://github.com/libretro-thumbnails/Atari_-_8-bit_Family.git
 	branch = main
 	ignore = dirty
 	shallow = true
@@ -740,5 +740,17 @@
 	path = Commodore - PET
 	url = https://github.com/libretro-thumbnails/Commodore_-_PET.git
 	branch = main
+	ignore = dirty
+	shallow = true
+[submodule "Atari - Jaguar CD"]
+	path = Atari - Jaguar CD
+	url = https://github.com/libretro-thumbnails/Atari_-_Jaguar_CD.git
+	branch = master
+	ignore = dirty
+	shallow = true
+[submodule "PuzzleScript"]
+	path = PuzzleScript
+	url = https://github.com/libretro-thumbnails/PuzzleScript.git
+	branch = master
 	ignore = dirty
 	shallow = true
