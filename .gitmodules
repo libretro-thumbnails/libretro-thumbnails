@@ -550,9 +550,9 @@
 	branch = master
 	ignore = dirty
 	shallow = true
-[submodule "Nintendo - Nintendo 3DS (DLC)"]
+[submodule "Nintendo - Nintendo 3DS (Digital)"]
 	path = Nintendo - Nintendo 3DS (Digital)
-	url = https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS_DLC.git
+	url = https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS_Digital.git
 	branch = master
 	ignore = dirty
 	shallow = true
@@ -751,6 +751,12 @@
 [submodule "PuzzleScript"]
 	path = PuzzleScript
 	url = https://github.com/libretro-thumbnails/PuzzleScript.git
+	branch = master
+	ignore = dirty
+	shallow = true
+[submodule "Fujitsu - FM Towns"]
+	path = Fujitsu - FM Towns
+	url = https://github.com/libretro-thumbnails/Fujitsu_-_FM_Towns.git
 	branch = master
 	ignore = dirty
 	shallow = true
